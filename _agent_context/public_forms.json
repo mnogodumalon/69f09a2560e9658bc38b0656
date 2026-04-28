@@ -1,0 +1,75 @@
+{
+  "version": 1,
+  "forms": [
+    {
+      "entity": "kundenverwaltung",
+      "app_id": "69f09a00e930edd3c981184d",
+      "path": "/rest/apps/69f09a00e930edd3c981184d/records",
+      "allowed_fields": [
+        "firma",
+        "kundennummer",
+        "ansprechpartner_vorname",
+        "ansprechpartner_nachname",
+        "ansprechpartner_telefon",
+        "ansprechpartner_email",
+        "liefer_strasse",
+        "liefer_hausnummer",
+        "liefer_plz",
+        "liefer_ort",
+        "ust_idnr",
+        "ihr_zeichen"
+      ],
+      "pow": true,
+      "pow_difficulty": 50000,
+      "title": "Kundenverwaltung — Formular"
+    },
+    {
+      "entity": "artikelverwaltung",
+      "app_id": "69f09a07d2e18772dfc533b7",
+      "path": "/rest/apps/69f09a07d2e18772dfc533b7/records",
+      "allowed_fields": [
+        "artikel_nummer",
+        "artikel_bezeichnung",
+        "artikel_einheit",
+        "artikel_gewicht_je_einheit",
+        "artikel_lieferzeit",
+        "artikel_bemerkung"
+      ],
+      "pow": true,
+      "pow_difficulty": 50000,
+      "title": "Artikelverwaltung — Formular"
+    },
+    {
+      "entity": "angebotserstellung",
+      "app_id": "69f09a08fa9bc9e998ec086a",
+      "path": "/rest/apps/69f09a08fa9bc9e998ec086a/records",
+      "allowed_fields": [
+        "angebotsnummer",
+        "vorgangsnummer",
+        "angebotsdatum",
+        "lieferdatum",
+        "ap_vorname",
+        "ap_nachname",
+        "ap_telefon",
+        "ap_email",
+        "liefer_strasse_angebot",
+        "liefer_hausnummer_angebot",
+        "liefer_plz_angebot",
+        "liefer_ort_angebot",
+        "artikel_menge",
+        "artikel_gesamtgewicht",
+        "artikel_lieferfenster",
+        "spediteur_name",
+        "versandbedingung",
+        "ihr_beleg",
+        "ihr_zeichen_angebot",
+        "lieferant_nr",
+        "bemerkungen",
+        "angebot_bestaetigt"
+      ],
+      "pow": true,
+      "pow_difficulty": 50000,
+      "title": "Angebotserstellung — Formular"
+    }
+  ]
+}
